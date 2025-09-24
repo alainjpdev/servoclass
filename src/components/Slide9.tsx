@@ -60,7 +60,7 @@ export default function Slide9() {
       {/* Image */}
       <div className="flex justify-center mt-6 px-6">
         <img 
-          src="/src/assets/images/wokwi/add.png" 
+            src="/assets/images/wokwi/add.png"
           alt="Menú de Componentes en Wokwi" 
           className="max-w-5xl w-full h-auto rounded-lg shadow-lg"
         />

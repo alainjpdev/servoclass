@@ -125,3 +125,4 @@ $RECYCLE.BIN/
 .svelte-kit
 
 # End of https://www.gitignore.io/api/node,react,typescript,vite
+.vercel

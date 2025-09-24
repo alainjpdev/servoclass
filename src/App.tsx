@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { ArrowLeft, ArrowRight, Play, Pause, Moon, Sun } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowLeft, ArrowRight, Moon, Sun } from 'lucide-react';
 import { Button } from './components/ui/Button';
 import { Logo } from './components/ui/Logo';
 import { useDarkMode } from './hooks/useDarkMode';

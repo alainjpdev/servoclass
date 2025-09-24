@@ -1,5 +1,5 @@
 import React from 'react';
-import logohappy from '../../assets/images/logohappy.png';
+// Logo component - using public path
 
 interface LogoProps {
   size?: 'sm' | 'md' | 'lg' | 'xl';
@@ -19,7 +19,7 @@ export const Logo: React.FC<LogoProps> = ({
 
   return (
     <img 
-      src={logohappy} 
+      src="/assets/images/logohappy.png" 
       alt="Happy Tribe Logo" 
       className={`${sizeClasses[size]} ${className}`}
     />

@@ -8,7 +8,7 @@ export default function Slide1() {
       <div className="text-center mb-4 px-2">
         <div className="flex justify-center mb-4">
           <img 
-            src="/src/assets/images/wokwi/slide1intro.png" 
+            src="/assets/images/wokwi/slide1intro.png" 
             alt="Wokwi Simulator Introduction" 
             className="max-w-6xl w-full h-auto rounded-lg shadow-lg"
           />

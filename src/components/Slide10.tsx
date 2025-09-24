@@ -86,7 +86,7 @@ export default function Slide10() {
       {/* Image */}
       <div className="flex justify-center mt-6 px-6">
         <img 
-          src="/src/assets/images/wokwi/con.png" 
+            src="/assets/images/wokwi/con.png"
           alt="Conexión del Servo al Pico W en Wokwi" 
           className="max-w-4xl w-full h-auto rounded-lg shadow-lg"
         />

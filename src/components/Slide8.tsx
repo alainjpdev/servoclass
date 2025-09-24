@@ -60,7 +60,7 @@ export default function Slide8() {
       {/* Image */}
       <div className="flex justify-center mt-6 px-6">
         <img 
-          src="/src/assets/images/wokwi/micro.png" 
+            src="/assets/images/wokwi/micro.png"
           alt="Raspberry Pi Pico W en Wokwi" 
           className="max-w-4xl w-full h-auto rounded-lg shadow-lg"
         />

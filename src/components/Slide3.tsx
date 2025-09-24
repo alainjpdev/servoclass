@@ -122,7 +122,7 @@ export default function Slide3() {
       {/* Image at the bottom */}
       <div className="flex justify-center mt-6 px-6">
         <img 
-          src="/src/assets/images/wokwi/createp.png" 
+            src="/assets/images/wokwi/createp.png"
           alt="Proceso de Creación de Cuenta Wokwi" 
           className="max-w-4xl w-full h-auto rounded-lg shadow-lg"
         />
